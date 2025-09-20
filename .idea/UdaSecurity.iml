@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/UdaSecurity/starter/catpoint-parent/src/main/java" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/starter/catpoint-parent/ImageService/src/main/java" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/starter/catpoint-parent/ImageService/src/test/java" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/starter/catpoint-parent/SecurityService/src/main/java" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/starter/catpoint-parent/SecurityService/src/test/java" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/starter/catpoint-parent/src/test/java" isTestSource="true" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="library" scope="TEST" name="Maven: org.junit.jupiter:junit-jupiter-api:5.8.2" level="project" />
+    <orderEntry type="library" scope="TEST" name="Maven: org.junit.jupiter:junit-jupiter-params:5.13.0-M2" level="project" />
+    <orderEntry type="library" scope="TEST" name="Maven: org.mockito:mockito-junit-jupiter:3.6.28" level="project" />
+    <orderEntry type="library" scope="TEST" name="Maven: org.mockito:mockito-core:5.12.0" level="project" />
+    <orderEntry type="library" name="Maven: com.miglayout:miglayout-swing:5.3" level="project" />
+    <orderEntry type="library" name="Maven: com.google.code.gson:gson:2.10.1" level="project" />
+    <orderEntry type="library" name="Maven: com.google.guava:guava:32.1.2-jre" level="project" />
+    <orderEntry type="library" name="Maven: org.slf4j:slf4j-api:1.7.30" level="project" />
+    <orderEntry type="library" name="Maven: software.amazon.awssdk:auth:2.20.148" level="project" />
+    <orderEntry type="library" name="Maven: software.amazon.awssdk:sdk-core:2.20.148" level="project" />
+    <orderEntry type="library" name="Maven: software.amazon.awssdk:regions:2.20.148" level="project" />
+    <orderEntry type="library" name="Maven: software.amazon.awssdk:rekognition:2.20.148" level="project" />
+  </component>
+</module>

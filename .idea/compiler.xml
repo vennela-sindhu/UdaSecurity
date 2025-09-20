@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="Image" />
+        <module name="Security" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="catpoint-parent (1)" target="14" />
+      <module name="catpoint-parent (2)" target="14" />
+      <module name="ImageService (1)" target="11" />
+      <module name="SecurityService (1)" target="14" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="Image" options="" />
+      <module name="ImageService (1)" options="-Xlint:all" />
+      <module name="Security" options="" />
+      <module name="SecurityService (1)" options="-Xlint:all" />
+      <module name="catpoint-parent (1)" options="" />
+    </option>
+  </component>
+</project>

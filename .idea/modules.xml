@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/starter/catpoint/Image/Image.iml" filepath="$PROJECT_DIR$/starter/catpoint/Image/Image.iml" />
+      <module fileurl="file://$PROJECT_DIR$/starter/catpoint/Security/Security.iml" filepath="$PROJECT_DIR$/starter/catpoint/Security/Security.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/UdaSecurity-Project.iml" filepath="$PROJECT_DIR$/.idea/UdaSecurity-Project.iml" />
+      <module fileurl="file://$PROJECT_DIR$/starter/catpoint/catpoint.iml" filepath="$PROJECT_DIR$/starter/catpoint/catpoint.iml" />
+      <module fileurl="file://$PROJECT_DIR$/starter/catpoint/catpoint-parent.iml" filepath="$PROJECT_DIR$/starter/catpoint/catpoint-parent.iml" />
+    </modules>
+  </component>
+</project>

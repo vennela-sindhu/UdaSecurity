@@ -1,0 +1,10 @@
+com\udacity\catpoint\service\SecurityServiceTest$SensorActivationTests.class
+com\udacity\catpoint\service\SecurityServiceTest$ImageProcessingTests.class
+com\udacity\catpoint\service\SecurityServiceTest$SensorDeactivationTests.class
+com\udacity\catpoint\service\SecurityServiceTest.class
+com\udacity\catpoint\service\SecurityServiceTest$ListenerNotificationTests.class
+com\udacity\catpoint\service\SecurityServiceTest$SystemArmingTests.class
+com\udacity\catpoint\service\SecurityServiceTest$BranchCoverageTests.class
+com\udacity\catpoint\service\SecurityServiceTest$EdgeCaseTests.class
+com\udacity\catpoint\service\SecurityServiceTest$AlarmStateTests.class
+com\udacity\catpoint\service\SecurityServiceTest$SensorManagementTests.class
